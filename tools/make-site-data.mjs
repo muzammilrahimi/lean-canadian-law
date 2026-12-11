@@ -20,7 +20,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OWNER = "richardsondx", REPO = "lean-canadian-law";
 const headers = { Accept: "application/vnd.github+json", "User-Agent": "lean-canadian-law-site-data" };
 if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-async function get(url) { const r = await fetch(url, { headers }); if (r.status === 404) return null; if (!r.ok) throw new Error(`${url} -> ${r.status}`); return r.json(); }
+async function get(url) { const r = await fetch(url, { headers }); if (r.status === 404 || r.status === 204) return null; if (!r.ok) throw new Error(`${url} -> ${r.status}`); return r.json(); }
 const readJson = p => JSON.parse(readFileSync(join(root, p), "utf8"));
 
 // --- counts (federal shape) ---
