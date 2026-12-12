@@ -610,8 +610,8 @@ DATA = [
                      "loss quantum (the amount of money that the estate of the "
                      "bankrupt would have received had the person complied with "
                      "the terms of the order); FR reads lui ordonner de verser "
-                     "la somme au syndic (referring back to the sum owed to the "
-                     "bankrupt).",
+                     "la somme au syndic (FR uses 'la somme' after introducing the debt to the "
+                     "bankrupt and requiring compliance with the order).",
         "conditions": [
             "The person served has failed to comply with the terms of the "
             "order",
