@@ -212,12 +212,13 @@ DATA = [
                      "standards) and introduces the triggers illustratively "
                      "(notamment).",
         "conditions": [
-            "Having regard to the applicable standards and to the personal "
-            "and family situation of the bankrupt",
-            "Again whenever the trustee becomes aware of a material change "
-            "in the bankrupt's financial situation",
-            "Again whenever the trustee is required to prepare a report "
-            "referred to in subsection 170(1)",
+            "EN: having regard to the applicable standards (FR: conformément "
+            "aux normes applicables) and to the personal and family situation "
+            "of the bankrupt",
+            "Again whenever (FR: notamment lorsqu'il) the trustee becomes "
+            "aware of a material change in the bankrupt's financial situation",
+            "Again whenever (FR: notamment lorsqu'il) the trustee is required "
+            "to prepare a report referred to in subsection 170(1)",
         ],
         "overrides": [],
         "quote": "The trustee shall, having regard to the applicable "
@@ -244,7 +245,9 @@ DATA = [
             "The trustee is required to determine whether the bankrupt has "
             "surplus income",
             "The trustee determines that there is surplus income",
-            "Having regard to the applicable standards",
+            "EN: having regard to the applicable standards; FR: conformément "
+            "aux normes applicables (in accordance with the applicable "
+            "standards)",
         ],
         "overrides": [],
         "quote": "fix, having regard to the applicable standards, the "
@@ -355,7 +358,9 @@ DATA = [
         "conditions": [
             "The trustee has received the official receiver's "
             "recommendation under subsection 68(5)",
-            "Having regard to the applicable standards",
+            "EN: having regard to the applicable standards; FR: conformément "
+            "aux normes applicables (in accordance with the applicable "
+            "standards)",
         ],
         "overrides": [],
         "quote": "On receipt of the official receiver’s recommendation, the "
@@ -502,9 +507,10 @@ DATA = [
             "the mediation; or",
             "(c) the bankrupt has failed to comply with the requirement to "
             "pay as determined under section 68",
-            "The court fixes the amount in accordance with the applicable "
-            "standards and having regard to the personal and family "
-            "situation of the bankrupt",
+            "The court fixes the amount EN: in accordance with the applicable "
+            "standards (FR: compte tenu des normes fixées par le surintendant) "
+            "and having regard to the personal and family situation of the "
+            "bankrupt",
         ],
         "overrides": [],
         "quote": "apply to the court to fix, by order, in accordance with "
